@@ -1,0 +1,3 @@
+Dataset: California Housing Dataset
+Source: scikit-learn library
+Description: Used for predicting median house prices based on socioeconomic features.
